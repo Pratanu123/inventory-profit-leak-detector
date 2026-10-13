@@ -1,0 +1,7 @@
+
+product_name,current_stock,units_sold_30d,unit_cost,selling_price,lead_time_days,reorder_point
+Wireless Mouse,500,40,400,699,7,60
+Mechanical Keyboard,25,120,1800,2999,10,45
+USB-C Hub,180,90,900,1499,5,40
+Laptop Stand,300,20,650,1199,8,35
+Webcam,15,75,1200,1999,14,40
